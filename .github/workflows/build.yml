@@ -1,0 +1,34 @@
+name: Build & Test
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Native AOT (win-x64)
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Setup .NET SDK
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '10.0.x'
+
+    - name: Run Tests
+      run: dotnet test .\tests\RadioPanel.Tests\RadioPanel.Tests.csproj -c Release --verbosity normal
+
+    - name: Publish Native AOT Single-File Executable
+      run: dotnet publish .\src\RadioPanel\RadioPanel.csproj -c Release -r win-x64 -o .\publish
+
+    - name: Upload Build Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: RadioPanel-win-x64
+        path: publish/RadioPanel.exe

@@ -1,8 +1,28 @@
+# Build and publish outputs
 **/bin/
 **/obj/
+publish/
+**/publish/
+
+# Visual Studio & IDEs
 .vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# Test results
 TestResults/
-**/*.user
-**/*.suo
+*.trx
+*.coverage
+
+# Debug symbols & local logs
 **/*.pdb
+*.log
+*.tmp
+
+# Local settings and MSFS runtime DLLs
 **/SimConnect.dll
+settings.ini
