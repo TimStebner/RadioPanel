@@ -1,4 +1,4 @@
-# PRODUCT.md – MSFS Radio Panel
+# PROJECT.md – MSFS Radio Panel
 
 > Ziele und Grundaufbau. Anpassen, wenn sich diese ändern, nicht nach jeder Sitzung.
 > Erstfassung 2026-12-04, abgeleitet aus `README.md`, `design.md`, `implementation-plan.md` und der Projektdatei.

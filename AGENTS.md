@@ -1,6 +1,6 @@
 # AGENTS.md – MSFS Radio Panel
 
-Regeln für Coding-Agenten in diesem öffentlichen Repository. Ziele und Aufbau: [PRODUCT.md](PRODUCT.md).
+Regeln für Coding-Agenten in diesem öffentlichen Repository. Ziele und Aufbau: [PROJECT.md](PROJECT.md). Eine `PRODUCT.md` gehört dem Design-Skill impeccable.
 
 ## Projekt
 
