@@ -26,3 +26,6 @@ TestResults/
 # Local settings and MSFS runtime DLLs
 **/SimConnect.dll
 settings.ini
+
+# Fortschritt/Übergabe liegt nicht in diesem öffentlichen Repo
+/PROGRESS.md
